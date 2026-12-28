@@ -4,10 +4,10 @@
 
 面向 ColorOS 17 的 LSPosed 增强模块，在保留原生交互体验的同时，定制音量面板、快捷操作与系统级液态玻璃视觉效果。
 
-![Platform](https://img.shields.io/badge/Platform-ColorOS%2017%20%7C%20Android%2013%2B-3DDC84?logo=android&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-ColorOS%2017-3DDC84?logo=android&logoColor=white)
 ![Framework](https://img.shields.io/badge/Framework-LSPosed-6C5CE7)
 ![UI](https://img.shields.io/badge/UI-LiquidGlassUI-0A84FF)
-![License](https://img.shields.io/badge/License-MITNC--1.1-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## 简介
 
-**ColorGlass** 是一款专为 ColorOS 17 打造的开源系统增强模块。它基于系统原生音量面板与界面交互进行扩展，在不破坏原有使用习惯的前提下，提供丰富的布局定制、快捷控制以及 iOS 26 / iOS 27 风格的液态玻璃（Liquid Glass）视觉体验。
+**ColorGlass** 是一款专为 ColorOS 17 打造的开源系统增强模块。它基于系统原生音量面板与界面交互进行扩展，在不破坏原有使用习惯的前提下，提供丰富的布局定制、快捷控制以及 iOS 27 风格的液态玻璃（Liquid Glass）视觉体验。
 
 ## 核心特性
 
@@ -31,7 +31,7 @@
 - **图标自定义配色**：分别为媒体、铃声、通知、闹钟与通话图标定制颜色，内置可编辑预设色板与一键还原。
 
 ### 🫧 全局液态玻璃（Liquid Glass）
-- **双风格切换**：支持 iOS 26 与 iOS 27 两种液态玻璃风格。
+- **iOS 27 液态玻璃**：提供细腻的折射、高光与通透质感。
 - **多场景覆盖**：覆盖音量面板、通知中心、横幅通知、流体云展开、控制中心、锁屏界面、桌面文件夹与抽屉。
 - **灵活微调**：支持统一圆角与全局参数调节，也可针对各个界面场景单独配置或一键恢复跟随全局；支持保存自定义预设及调整采样帧率。
 
@@ -41,7 +41,7 @@
 
 ## 使用要求
 
-- **系统**：ColorOS 17（Android 13 及以上）
+- **系统**：ColorOS 17
 - **环境**：已获取 Root 权限并安装 LSPosed 框架
 
 > 模块依赖系统内部界面结构，不同机型或系统更新后可能需要适配。
@@ -74,6 +74,7 @@ git submodule update --init
 
 ## 致谢
 
+- [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)（Kyant0，Apache-2.0）— 提供液态玻璃背景采样、图形与交互预览基础
 - [LiquidGlassUI](https://github.com/SUlTlUS/LiquidGlassUI) — 提供液态玻璃组件与界面框架
 - [LSPosed](https://github.com/LSPosed/LSPosed) — 提供模块运行框架
 
@@ -84,4 +85,6 @@ git submodule update --init
 
 ## 许可协议
 
-本项目采用 **MIT + No Capture License (MITNC-1.1)**（`LicenseRef-MITNC-1.1`）发布，详情请参阅 [LICENSE](LICENSE)。
+本项目采用 **GNU General Public License v3.0 (GPL-3.0)** 发布，详情请参阅 [LICENSE](LICENSE)。
+
+第三方开源组件保留其各自原有许可协议。其中 [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) 采用 **Apache License 2.0**（与 GPL-3.0 兼容），声明与完整许可文本请参阅 [NOTICE](NOTICE) 与 [LICENSES/Apache-2.0-AndroidLiquidGlass.txt](LICENSES/Apache-2.0-AndroidLiquidGlass.txt)。
